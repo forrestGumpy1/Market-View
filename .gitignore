@@ -1,0 +1,17 @@
+node_modules/
+frontend/node_modules/
+.npm-cache/
+
+*.log
+*.out.log
+*.err.log
+
+dist/
+build/
+frontend/dist/
+
+.env
+.env.*
+
+.DS_Store
+Thumbs.db

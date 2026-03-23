@@ -1,0 +1,16 @@
+{
+  "name": "market-gateway",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "start": "node server.js",
+    "dev:gateway": "node server.js"
+  },
+  "dependencies": {
+    "redis": "^4.6.13",
+    "ws": "^8.17.0"
+  },
+  "optionalDependencies": {
+    "uWebSockets.js": "^20.51.0"
+  }
+}
